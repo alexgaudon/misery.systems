@@ -250,18 +250,6 @@ img {
   margin: var(--space-4) 0;
 }
 
-.img-label {
-  position: absolute;
-  background-color: var(--accent);
-  color: var(--bg);
-  font-size: 0.75rem;
-  padding: 0.125rem 0.5rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  white-space: nowrap;
-  box-shadow: 0 0 12px var(--accent-glow);
-}
-
 /* Footer */
 footer {
   padding: var(--space-4) 0 var(--space-2);
