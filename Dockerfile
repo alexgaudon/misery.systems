@@ -1,7 +1,8 @@
-# Node 22.23.4 fixes the October 2026 security releases (HIGH severity:
-# Brotli decoder OOB write, TLS hostname bypasses, dns.resolve NUL truncation).
-# See https://nodejs.org/en/blog/vulnerability/october-2026-security-releases
-FROM node:22.23.4-alpine AS base
+# Node 22.24.0 fixes the December 2026 security releases (HTTP/2, TLS and
+# crypto vulnerabilities). Node 22 is not affected by the critical 26.x
+# JSON.parse bug (CVE-2026-143945).
+# See https://nodejs.org/en/blog/vulnerability/december-2026-security-releases
+FROM node:22.24.0-alpine AS base
 WORKDIR /app
 
 COPY package.json package-lock.json ./
